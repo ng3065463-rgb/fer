@@ -1,0 +1,615 @@
+```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Portal de Información, Prevención y Denuncia</title>
+
+<meta name="description" content="Información sobre abuso sexual, acoso sexual, difamación, legislación y procedimientos de denuncia.">
+<meta name="keywords" content="abuso sexual, acoso sexual, difamación, denuncia, derechos humanos">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#f4f4f4;
+color:#333;
+line-height:1.6;
+}
+
+header{
+background:#0D3B66;
+color:white;
+position:fixed;
+width:100%;
+top:0;
+z-index:1000;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 10%;
+}
+
+.logo{
+font-size:1.3rem;
+font-weight:bold;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:20px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:500;
+}
+
+.hero{
+background:linear-gradient(rgba(13,59,102,.8),rgba(13,59,102,.8)),
+url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f');
+background-size:cover;
+background-position:center;
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero-content h1{
+font-size:3rem;
+margin-bottom:20px;
+}
+
+.hero-content p{
+font-size:1.2rem;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+padding:12px 25px;
+background:#C1121F;
+color:white;
+text-decoration:none;
+border-radius:5px;
+margin:5px;
+}
+
+section{
+padding:100px 10%;
+background:white;
+margin-bottom:10px;
+}
+
+section h2{
+color:#0D3B66;
+margin-bottom:20px;
+}
+
+.card-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+margin-top:30px;
+}
+
+.card{
+background:#f8f9fa;
+padding:20px;
+border-left:5px solid #1E6091;
+border-radius:8px;
+box-shadow:0 2px 5px rgba(0,0,0,.1);
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+}
+
+table th{
+background:#0D3B66;
+color:white;
+padding:10px;
+}
+
+table td{
+padding:10px;
+border:1px solid #ddd;
+}
+
+.contact-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+margin-top:30px;
+}
+
+.contact-card{
+background:#f8f9fa;
+padding:20px;
+border-radius:10px;
+text-align:center;
+}
+
+.contact-card a{
+display:inline-block;
+margin-top:10px;
+padding:10px 20px;
+background:#1E6091;
+color:white;
+text-decoration:none;
+border-radius:5px;
+}
+
+form{
+background:#f8f9fa;
+padding:30px;
+border-radius:10px;
+}
+
+form input,
+form select,
+form textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+form button{
+background:#C1121F;
+color:white;
+padding:12px 25px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+footer{
+background:#0D3B66;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+.alert{
+display:none;
+background:#28a745;
+color:white;
+padding:15px;
+margin-bottom:15px;
+border-radius:5px;
+}
+
+@media(max-width:768px){
+
+.navbar{
+flex-direction:column;
+}
+
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.hero-content h1{
+font-size:2rem;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="navbar">
+<div class="logo">Portal de Prevención y Denuncia</div>
+
+<nav>
+<ul>
+<li><a href="#inicio">Inicio</a></li>
+<li><a href="#abuso">Abuso Sexual</a></li>
+<li><a href="#acoso">Acoso Sexual</a></li>
+<li><a href="#difamacion">Difamación</a></li>
+<li><a href="#legislacion">Legislación</a></li>
+<li><a href="#denuncia">Denuncia</a></li>
+<li><a href="#contacto">Contacto</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<section class="hero" id="inicio">
+<div class="hero-content">
+<h1>Información, Prevención y Denuncia</h1>
+
+<p>
+Conoce tus derechos, identifica conductas ilícitas y encuentra orientación para denunciarlas.
+</p>
+
+<a href="#abuso" class="btn">Conocer Más</a>
+<a href="#denuncia" class="btn">Reportar un Caso</a>
+</div>
+</section>
+
+<section id="abuso">
+<h2>Abuso Sexual</h2>
+
+<p>
+El abuso sexual es cualquier acto de naturaleza sexual realizado sin consentimiento o mediante coacción,
+manipulación, amenazas o aprovechamiento de una situación de vulnerabilidad.
+</p>
+
+<div class="card-container">
+
+<div class="card">
+<h3>Tipos</h3>
+<p>
+Tocamientos indebidos, explotación sexual, abuso infantil, violación y otras conductas sexuales no consentidas.
+</p>
+</div>
+
+<div class="card">
+<h3>Señales de Alerta</h3>
+<p>
+Cambios bruscos de conducta, ansiedad, aislamiento, depresión, miedo y alteraciones emocionales.
+</p>
+</div>
+
+<div class="card">
+<h3>Consecuencias</h3>
+<p>
+Impacto psicológico, emocional, físico, familiar y social.
+</p>
+</div>
+
+</div>
+
+<br>
+
+<h3>¿Qué hacer si eres víctima?</h3>
+
+<ul>
+<li>Buscar ayuda inmediata.</li>
+<li>Conservar evidencias.</li>
+<li>Solicitar apoyo psicológico.</li>
+<li>Acudir a las autoridades competentes.</li>
+<li>Presentar una denuncia formal.</li>
+</ul>
+
+</section>
+
+<section id="acoso">
+
+<h2>Acoso Sexual</h2>
+
+<p>
+El acoso sexual comprende conductas de naturaleza sexual no deseadas que afectan la dignidad,
+la libertad o el bienestar de una persona.
+</p>
+
+<div class="card-container">
+
+<div class="card">
+<h3>Laboral</h3>
+<p>
+Propuestas inapropiadas, comentarios sexuales y amenazas relacionadas con el empleo.
+</p>
+</div>
+
+<div class="card">
+<h3>Escolar</h3>
+<p>
+Conductas ofensivas por parte de estudiantes o personal educativo.
+</p>
+</div>
+
+<div class="card">
+<h3>Digital</h3>
+<p>
+Mensajes no solicitados, hostigamiento en redes sociales y difusión de contenido íntimo.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="difamacion">
+
+<h2>Difamación</h2>
+
+<p>
+La difamación consiste en difundir información falsa que afecta la reputación de una persona.
+</p>
+
+<div class="card-container">
+
+<div class="card">
+<h3>Difamación</h3>
+<p>
+Declaraciones falsas que dañan la imagen pública.
+</p>
+</div>
+
+<div class="card">
+<h3>Calumnia</h3>
+<p>
+Atribuir falsamente la comisión de un delito.
+</p>
+</div>
+
+<div class="card">
+<h3>Injuria</h3>
+<p>
+Expresiones ofensivas que lesionan la dignidad.
+</p>
+</div>
+
+</div>
+
+<br>
+
+<h3>Evidencias recomendadas</h3>
+
+<ul>
+<li>Capturas de pantalla.</li>
+<li>Correos electrónicos.</li>
+<li>Enlaces web.</li>
+<li>Testigos.</li>
+</ul>
+
+</section>
+
+<section id="legislacion">
+
+<h2>Legislación y Procedimiento de Denuncia</h2>
+
+<p>
+La legislación aplicable varía según el país y la jurisdicción correspondiente.
+Se recomienda consultar fuentes oficiales y asesoría jurídica especializada.
+</p>
+
+<table>
+
+<tr>
+<th>Conducta</th>
+<th>Autoridad</th>
+<th>Evidencias</th>
+<th>Procedimiento</th>
+</tr>
+
+<tr>
+<td>Abuso Sexual</td>
+<td>Fiscalía</td>
+<td>Testimonios, documentos, peritajes</td>
+<td>Denuncia formal</td>
+</tr>
+
+<tr>
+<td>Acoso Sexual</td>
+<td>Fiscalía o institución</td>
+<td>Mensajes, testigos</td>
+<td>Reporte y denuncia</td>
+</tr>
+
+<tr>
+<td>Difamación</td>
+<td>Autoridad competente</td>
+<td>Capturas, enlaces</td>
+<td>Acción legal</td>
+</tr>
+
+</table>
+
+</section>
+
+<section id="contacto">
+
+<h2>Ayuda y Contacto</h2>
+
+<div class="contact-grid">
+
+<div class="contact-card">
+<h3>Teléfono</h3>
+<p>55 1234 5678</p>
+<a href="tel:5512345678">Llamar</a>
+</div>
+
+<div class="contact-card">
+<h3>WhatsApp</h3>
+<p>55 9876 5432</p>
+<a href="https://wa.me/525598765432">WhatsApp</a>
+</div>
+
+<div class="contact-card">
+<h3>Correo</h3>
+<p>atencion@portaldenuncia.org</p>
+<a href="mailto:atencion@portaldenuncia.org">Enviar correo</a>
+</div>
+
+</div>
+
+<br>
+
+<p>
+<strong>
+IMPORTANTE:
+Los datos anteriores son ejemplos y deben sustituirse por los canales oficiales correspondientes.
+</strong>
+</p>
+
+</section>
+
+<section id="denuncia">
+
+<h2>Formulario de Reporte</h2>
+
+<div class="alert" id="mensaje">
+Su reporte ha sido recibido correctamente.
+</div>
+
+<form id="formulario">
+
+<label>Nombre completo</label>
+<input type="text" id="nombre" required>
+
+<label>Edad</label>
+<input type="number" id="edad" required>
+
+<label>Correo electrónico</label>
+<input type="email" id="correo" required>
+
+<label>Teléfono</label>
+<input type="tel" id="telefono" required>
+
+<label>Tipo de situación</label>
+
+<select id="tipo" required>
+<option value="">Seleccione</option>
+<option>Abuso Sexual</option>
+<option>Acoso Sexual</option>
+<option>Difamación</option>
+<option>Otro</option>
+</select>
+
+<label>Fecha aproximada</label>
+<input type="date" id="fecha">
+
+<label>Lugar de los hechos</label>
+<input type="text" id="lugar">
+
+<label>Descripción</label>
+<textarea rows="6" id="descripcion" required></textarea>
+
+<label>Adjuntar archivo</label>
+<input type="file" id="archivo">
+
+<label>
+<input type="checkbox" id="acepta">
+Acepto el tratamiento de mis datos personales.
+</label>
+
+<br><br>
+
+<button type="submit">
+ENVIAR REPORTE
+</button>
+
+</form>
+
+</section>
+
+<section>
+
+<h2>Política de Privacidad</h2>
+
+<p>
+Los datos proporcionados serán tratados con confidencialidad y utilizados únicamente
+para fines relacionados con la atención de reportes y solicitudes.
+</p>
+
+<p>
+Los usuarios podrán ejercer sus derechos de acceso, rectificación, cancelación y oposición
+conforme a la legislación aplicable.
+</p>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 Portal de Información, Prevención y Denuncia.
+</p>
+
+<p>
+Todos los derechos reservados.
+</p>
+
+</footer>
+
+<script>
+
+document.getElementById("formulario")
+.addEventListener("submit", function(e){
+
+e.preventDefault();
+
+let nombre=document.getElementById("nombre").value;
+let correo=document.getElementById("correo").value;
+let telefono=document.getElementById("telefono").value;
+let edad=document.getElementById("edad").value;
+let acepta=document.getElementById("acepta").checked;
+
+if(nombre==="" || correo==="" || telefono==="" || edad===""){
+alert("Complete todos los campos obligatorios.");
+return;
+}
+
+if(!acepta){
+alert("Debe aceptar el tratamiento de datos.");
+return;
+}
+
+let datos={
+nombre,
+correo,
+telefono,
+edad,
+tipo:document.getElementById("tipo").value,
+fecha:document.getElementById("fecha").value,
+lugar:document.getElementById("lugar").value,
+descripcion:document.getElementById("descripcion").value
+};
+
+localStorage.setItem(
+"ultimoReporte",
+JSON.stringify(datos)
+);
+
+document.getElementById("mensaje").style.display="block";
+
+document.getElementById("formulario").reset();
+
+window.scrollTo({
+top:document.getElementById("denuncia").offsetTop-100,
+behavior:"smooth"
+});
+
+});
+
+</script>
+
+</body>
+</html>
+```
